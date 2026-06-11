@@ -1,0 +1,10 @@
+# Secret keys aur tokens ke liye
+.env
+.env.local
+
+# Python ka faltu kachra
+__pycache__/
+*.pyc
+
+# Mac ki temporary files
+.DS_Store
